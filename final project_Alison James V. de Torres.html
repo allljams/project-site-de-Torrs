@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alison James V. de Torres - Profile</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f4f6f9;
+      color: #222;
+    }
+
+    header {
+      background: #1d3557;
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.3em;
+      font-weight: 700;
+    }
+
+    header p {
+      margin-top: 8px;
+      font-size: 1.1em;
+      font-weight: 300;
+    }
+
+    nav {
+      margin-top: 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      font-size: 0.95em;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    section {
+      background: white;
+      padding: 25px;
+      margin-bottom: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    section h2 {
+      margin-top: 0;
+      color: #1d3557;
+      font-size: 1.5em;
+      border-left: 5px solid #457b9d;
+      padding-left: 10px;
+    }
+
+    section p {
+      line-height: 1.7;
+      font-size: 1.05em;
+    }
+
+    /* SLIDESHOW STYLE */
+    .slideshow-container {
+      position: relative;
+      max-width: 100%;
+      margin: 20px auto;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    }
+
+    .slides {
+      display: none;
+      width: 100%;
+    }
+
+    /* FIXED IMAGE FITTING */
+    .slides img {
+      width: 100%;
+      height: 420px;
+      object-fit: contain; /* FIT IMAGE WITHOUT CROPPING */
+      background: #000;    /* background for empty space */
+      display: block;
+    }
+
+    .prev, .next {
+      cursor: pointer;
+      position: absolute;
+      top: 50%;
+      padding: 12px;
+      margin-top: -20px;
+      color: white;
+      font-weight: bold;
+      font-size: 20px;
+      background: rgba(0,0,0,0.55);
+      border-radius: 50%;
+      user-select: none;
+      transition: 0.3s;
+    }
+
+    .prev:hover, .next:hover {
+      background: rgba(0,0,0,0.85);
+    }
+
+    .prev {
+      left: 15px;
+    }
+
+    .next {
+      right: 15px;
+    }
+
+    .dots-container {
+      text-align: center;
+      margin-top: 12px;
+    }
+
+    .dot {
+      cursor: pointer;
+      height: 12px;
+      width: 12px;
+      margin: 0 5px;
+      background-color: #bbb;
+      border-radius: 50%;
+      display: inline-block;
+      transition: background-color 0.3s;
+    }
+
+    .active, .dot:hover {
+      background-color: #1d3557;
+    }
+
+    /* CONTACT */
+    .contact-info a {
+      text-decoration: none;
+      color: #1d3557;
+      font-weight: 600;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background: #1d3557;
+      color: white;
+      text-align: center;
+      padding: 18px;
+      margin-top: 30px;
+      font-size: 0.9em;
+    }
+
+    /* SMALL TITLE */
+    .small-title {
+      margin-top: 20px;
+      font-size: 1.2em;
+      font-weight: 600;
+      color: #1d3557;
+    }
+
+    /* RESPONSIVE SLIDESHOW */
+    @media (max-width: 768px) {
+      .slides img {
+        height: 280px;
+      }
+
+      header h1 {
+        font-size: 1.8em;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Alison James V. de Torres</h1>
+    <p>Criminology Student | Future Law Enforcement Professional</p>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#criminology">Criminology</a>
+      <a href="#gallery">Car Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+
+    <!-- ABOUT ME WITH SLIDESHOW SLOT -->
+    <section id="about">
+      <h2>About Me</h2>
+
+      <p>
+        Hello! My name is <strong>Alison James V. de Torres</strong>, a 21-year-old criminology student.
+        I am committed to understanding law enforcement practices, justice systems, and public safety.
+        I aim to build strong analytical, investigative, and decision-making skills that will support my future career in the field of criminology.
+      </p>
+
+      <p class="small-title">Personal Photo Slideshow</p>
+
+      <!-- PERSONAL SLIDESHOW -->
+      <div class="slideshow-container">
+
+        <div class="slides personalSlides">
+          <img src="Pic1.jpg" alt="Personal Photo 1">
+        </div>
+
+        <div class="slides personalSlides">
+          <img src="Pic2.jpg" alt="Personal Photo 2">
+        </div>
+
+        <div class="slides personalSlides">
+          <img src="Pic3.jpg" alt="Personal Photo 3">
+        </div>
+
+        <a class="prev" onclick="plusSlides(-1, 'personal')">&#10094;</a>
+        <a class="next" onclick="plusSlides(1, 'personal')">&#10095;</a>
+      </div>
+
+      <div class="dots-container">
+        <span class="dot personalDot" onclick="currentSlide(1, 'personal')"></span>
+        <span class="dot personalDot" onclick="currentSlide(2, 'personal')"></span>
+        <span class="dot personalDot" onclick="currentSlide(3, 'personal')"></span>
+      </div>
+
+    </section>
+
+    <!-- CRIMINOLOGY BACKGROUND (TEXT ONLY) -->
+    <section id="criminology">
+      <h2>Criminology Background</h2>
+      <p>
+        Studying criminology provides me with knowledge in crime theories, criminal investigation,
+        criminal justice procedures, and the behavioral factors that influence crime and social order.
+        This program has helped me develop critical thinking, situational awareness, and ethical responsibility.
+      </p>
+
+      <p>
+        I am particularly interested in case analysis, crime prevention strategies, and the role of law enforcement
+        in maintaining peace and security in the community.
+      </p>
+    </section>
+
+    <!-- CAR GALLERY SLIDESHOW (HONDA / JDM) -->
+    <section id="gallery">
+      <h2>Profile Gallery - Honda Cars</h2>
+
+      <p>
+        I have a strong interest in Japanese Domestic Market (JDM) culture, especially Honda vehicles.
+        The Civic EK and EG are well-known for their tuning potential, reliability, and motorsport influence.
+      </p>
+
+      <!-- CAR SLIDESHOW -->
+      <div class="slideshow-container">
+
+        <div class="slides carSlides">
+          <img src="Honda1.jpg" alt="Honda Civic EG">
+        </div>
+
+        <div class="slides carSlides">
+          <img src="Honda2.png" alt="Honda Civic EK">
+        </div>
+
+        <div class="slides carSlides">
+          <img src="Honda3.png" alt="Honda Civic Type R">
+        </div>
+
+        <a class="prev" onclick="plusSlides(-1, 'car')">&#10094;</a>
+        <a class="next" onclick="plusSlides(1, 'car')">&#10095;</a>
+      </div>
+
+      <div class="dots-container">
+        <span class="dot carDot" onclick="currentSlide(1, 'car')"></span>
+        <span class="dot carDot" onclick="currentSlide(2, 'car')"></span>
+        <span class="dot carDot" onclick="currentSlide(3, 'car')"></span>
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact Information</h2>
+
+      <p class="contact-info">
+        📞 Phone: <a href="tel:09688703585">09688703585</a><br><br>
+        📘 Facebook: <a href="https://www.facebook.com/Alison.de.Torres" target="_blank">Alison de Torres</a><br><br>
+        🔗 LinkedIn: <a href="https://www.linkedin.com" target="_blank">Visit LinkedIn</a><br><br>
+        📷 Instagram: <a href="https://www.instagram.com" target="_blank">Visit Instagram</a>
+      </p>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Alison James V. de Torres. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // Slide indexes for multiple slideshows
+    let slideIndexes = {
+      personal: 1,
+      car: 1
+    };
+
+    function showSlides(n, type) {
+      let slides, dots;
+
+      if (type === "personal") {
+        slides = document.getElementsByClassName("personalSlides");
+        dots = document.getElementsByClassName("personalDot");
+      } else if (type === "car") {
+        slides = document.getElementsByClassName("carSlides");
+        dots = document.getElementsByClassName("carDot");
+      }
+
+      if (n > slides.length) slideIndexes[type] = 1;
+      if (n < 1) slideIndexes[type] = slides.length;
+
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+
+      for (let i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+      }
+
+      slides[slideIndexes[type] - 1].style.display = "block";
+      dots[slideIndexes[type] - 1].className += " active";
+    }
+
+    function plusSlides(n, type) {
+      showSlides(slideIndexes[type] += n, type);
+    }
+
+    function currentSlide(n, type) {
+      showSlides(slideIndexes[type] = n, type);
+    }
+
+    // Initialize slideshows
+    showSlides(slideIndexes.personal, "personal");
+    showSlides(slideIndexes.car, "car");
+
+    // Auto slideshow
+    setInterval(() => {
+      plusSlides(1, "personal");
+    }, 5000);
+
+    setInterval(() => {
+      plusSlides(1, "car");
+    }, 4500);
+  </script>
+
+</body>
+</html>
